@@ -1,0 +1,189 @@
+{
+  "id": "kg-20261213-musicday-af89",
+  "story": "music_day",
+  "story_label": "Music Day",
+  "publish_day": "2026-12-13",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "MUSIC",
+      "question": "WHAT MAKES BEAUTIFUL MUSIC?",
+      "narration": "The kitten loves music! Pick an instrument!",
+      "reveal_line": "Yes! The drum. What a song!",
+      "hero_key": "MUSIC_1",
+      "options": [
+        {
+          "name": "drum",
+          "emoji": "🥁",
+          "correct": true
+        },
+        {
+          "name": "toilet",
+          "emoji": "🚽",
+          "correct": false
+        },
+        {
+          "name": "telephone",
+          "emoji": "☎️",
+          "correct": false
+        },
+        {
+          "name": "gift",
+          "emoji": "🎁",
+          "correct": false
+        }
+      ],
+      "hash": "1f6f1c3a3a31"
+    },
+    {
+      "type": "TOY",
+      "question": "THE KITTEN WANTS TO PLAY",
+      "narration": "The kitten wants to play! Choose a safe toy!",
+      "reveal_line": "That's right, the feather!",
+      "hero_key": "TOY_1",
+      "options": [
+        {
+          "name": "magnet",
+          "emoji": "🧲",
+          "correct": false
+        },
+        {
+          "name": "cactus",
+          "emoji": "🌵",
+          "correct": false
+        },
+        {
+          "name": "snake",
+          "emoji": "🐍",
+          "correct": false
+        },
+        {
+          "name": "feather",
+          "emoji": "🪶",
+          "correct": true
+        }
+      ],
+      "hash": "049c36e5bc18"
+    },
+    {
+      "type": "DRINK",
+      "question": "GIVE THE KITTEN A DRINK",
+      "narration": "The kitten is thirsty! Choose a drink!",
+      "reveal_line": "Yes! The cup with straw. So refreshing!",
+      "hero_key": "DRINK_1",
+      "options": [
+        {
+          "name": "lotion bottle",
+          "emoji": "🧴",
+          "correct": false
+        },
+        {
+          "name": "salt",
+          "emoji": "🧂",
+          "correct": false
+        },
+        {
+          "name": "cup with straw",
+          "emoji": "🥤",
+          "correct": true
+        },
+        {
+          "name": "ice",
+          "emoji": "🧊",
+          "correct": false
+        }
+      ],
+      "hash": "2076fdffe482"
+    },
+    {
+      "type": "ODD",
+      "question": "ONE IS NOT LIKE THE OTHERS",
+      "narration": "Find the odd one out! Look carefully!",
+      "reveal_line": "Yes! The ear of corn is different!",
+      "hero_key": "ODD_1",
+      "options": [
+        {
+          "name": "banana",
+          "emoji": "🍌",
+          "correct": false
+        },
+        {
+          "name": "banana",
+          "emoji": "🍌",
+          "correct": false
+        },
+        {
+          "name": "ear of corn",
+          "emoji": "🌽",
+          "correct": true
+        },
+        {
+          "name": "banana",
+          "emoji": "🍌",
+          "correct": false
+        }
+      ],
+      "hash": "b9847c6a6424"
+    },
+    {
+      "type": "FOOD",
+      "question": "FEED THE HUNGRY KITTEN",
+      "narration": "The kitten is so hungry! Choose the right food!",
+      "reveal_line": "Yes! Kittens love tuna can!",
+      "hero_key": "FOOD_3",
+      "options": [
+        {
+          "name": "tuna can",
+          "emoji": "🥫",
+          "correct": true
+        },
+        {
+          "name": "umbrella",
+          "emoji": "☂️",
+          "correct": false
+        },
+        {
+          "name": "battery",
+          "emoji": "🔋",
+          "correct": false
+        },
+        {
+          "name": "hot pepper",
+          "emoji": "🌶️",
+          "correct": false
+        }
+      ],
+      "hash": "bd3983f05151"
+    },
+    {
+      "type": "SLEEP",
+      "question": "THE KITTEN IS SLEEPY",
+      "narration": "The kitten is sleepy. Where should it sleep?",
+      "reveal_line": "Yes! A cozy basket. Good night!",
+      "hero_key": "SLEEP_2",
+      "options": [
+        {
+          "name": "loudspeaker",
+          "emoji": "📢",
+          "correct": false
+        },
+        {
+          "name": "kite",
+          "emoji": "🪁",
+          "correct": false
+        },
+        {
+          "name": "basket",
+          "emoji": "🧺",
+          "correct": true
+        },
+        {
+          "name": "roller coaster",
+          "emoji": "🎢",
+          "correct": false
+        }
+      ],
+      "hash": "3218d6c1e73f"
+    }
+  ]
+}

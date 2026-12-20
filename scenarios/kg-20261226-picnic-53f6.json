@@ -1,0 +1,189 @@
+{
+  "id": "kg-20261226-picnic-53f6",
+  "story": "picnic",
+  "story_label": "Picnic Day",
+  "publish_day": "2026-12-26",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "FOOD",
+      "question": "WHAT SHOULD THE KITTEN EAT?",
+      "narration": "Feed the kitten! Choose correctly!",
+      "reveal_line": "Yes! Kittens love shrimp!",
+      "hero_key": "FOOD_3",
+      "options": [
+        {
+          "name": "shrimp",
+          "emoji": "🦐",
+          "correct": true
+        },
+        {
+          "name": "balloon",
+          "emoji": "🎈",
+          "correct": false
+        },
+        {
+          "name": "cactus",
+          "emoji": "🌵",
+          "correct": false
+        },
+        {
+          "name": "socks",
+          "emoji": "🧦",
+          "correct": false
+        }
+      ],
+      "hash": "7a065876325c"
+    },
+    {
+      "type": "DRINK",
+      "question": "THE KITTEN IS THIRSTY",
+      "narration": "The kitten is thirsty! Choose a drink!",
+      "reveal_line": "Yes! The cup with straw. So refreshing!",
+      "hero_key": "DRINK_1",
+      "options": [
+        {
+          "name": "ice",
+          "emoji": "🧊",
+          "correct": false
+        },
+        {
+          "name": "clock",
+          "emoji": "⏰",
+          "correct": false
+        },
+        {
+          "name": "cup with straw",
+          "emoji": "🥤",
+          "correct": true
+        },
+        {
+          "name": "salt",
+          "emoji": "🧂",
+          "correct": false
+        }
+      ],
+      "hash": "1fe97d49ece6"
+    },
+    {
+      "type": "TOY",
+      "question": "PLAYTIME! CHOOSE ONE",
+      "narration": "Choose a toy for the kitten. Be careful!",
+      "reveal_line": "Yes! The ping pong ball. So fun!",
+      "hero_key": "TOY_1",
+      "options": [
+        {
+          "name": "magnet",
+          "emoji": "🧲",
+          "correct": false
+        },
+        {
+          "name": "brick",
+          "emoji": "🧱",
+          "correct": false
+        },
+        {
+          "name": "ping pong ball",
+          "emoji": "🏓",
+          "correct": true
+        },
+        {
+          "name": "snake",
+          "emoji": "🐍",
+          "correct": false
+        }
+      ],
+      "hash": "8ff4f844a99f"
+    },
+    {
+      "type": "ODD",
+      "question": "FIND THE ODD ONE OUT",
+      "narration": "Which one is different? Choose correctly!",
+      "reveal_line": "Yes! The banana is different!",
+      "hero_key": "ODD_2",
+      "options": [
+        {
+          "name": "ear of corn",
+          "emoji": "🌽",
+          "correct": false
+        },
+        {
+          "name": "ear of corn",
+          "emoji": "🌽",
+          "correct": false
+        },
+        {
+          "name": "ear of corn",
+          "emoji": "🌽",
+          "correct": false
+        },
+        {
+          "name": "banana",
+          "emoji": "🍌",
+          "correct": true
+        }
+      ],
+      "hash": "b68bf5c0915a"
+    },
+    {
+      "type": "RAIN",
+      "question": "KEEP THE KITTEN DRY",
+      "narration": "It's raining! What keeps the kitten dry?",
+      "reveal_line": "That's right! No more rain!",
+      "hero_key": "RAIN_1",
+      "options": [
+        {
+          "name": "fishing pole",
+          "emoji": "🎣",
+          "correct": false
+        },
+        {
+          "name": "fork and knife",
+          "emoji": "🍴",
+          "correct": false
+        },
+        {
+          "name": "house",
+          "emoji": "🏠",
+          "correct": true
+        },
+        {
+          "name": "book",
+          "emoji": "📕",
+          "correct": false
+        }
+      ],
+      "hash": "7032b143fc6a"
+    },
+    {
+      "type": "SLEEP",
+      "question": "BEDTIME! CHOOSE ONE",
+      "narration": "The kitten is sleepy. Where should it sleep?",
+      "reveal_line": "That's right. Sweet dreams, kitty!",
+      "hero_key": "SLEEP_2",
+      "options": [
+        {
+          "name": "pillow",
+          "emoji": "🛏️",
+          "correct": true
+        },
+        {
+          "name": "rocket",
+          "emoji": "🚀",
+          "correct": false
+        },
+        {
+          "name": "drum",
+          "emoji": "🥁",
+          "correct": false
+        },
+        {
+          "name": "kite",
+          "emoji": "🪁",
+          "correct": false
+        }
+      ],
+      "hash": "7b276e6ba468"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "kg-20261229-picnic-4cd7",
+  "story": "picnic",
+  "story_label": "Picnic Day",
+  "publish_day": "2026-12-29",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "FOOD",
+      "question": "WHAT SHOULD THE KITTEN EAT?",
+      "narration": "The kitten is so hungry! Choose the right food!",
+      "reveal_line": "Yes! The shrimp. Yummy!",
+      "hero_key": "FOOD_3",
+      "options": [
+        {
+          "name": "umbrella",
+          "emoji": "☂️",
+          "correct": false
+        },
+        {
+          "name": "lemon",
+          "emoji": "🍋",
+          "correct": false
+        },
+        {
+          "name": "battery",
+          "emoji": "🔋",
+          "correct": false
+        },
+        {
+          "name": "shrimp",
+          "emoji": "🦐",
+          "correct": true
+        }
+      ],
+      "hash": "886c3f200e4b"
+    },
+    {
+      "type": "DRINK",
+      "question": "WHAT CAN THE KITTEN DRINK?",
+      "narration": "The kitten is thirsty! Choose a drink!",
+      "reveal_line": "Yes! The glass of milk. So refreshing!",
+      "hero_key": "DRINK_1",
+      "options": [
+        {
+          "name": "candle",
+          "emoji": "🕯️",
+          "correct": false
+        },
+        {
+          "name": "lotion bottle",
+          "emoji": "🧴",
+          "correct": false
+        },
+        {
+          "name": "key",
+          "emoji": "🔑",
+          "correct": false
+        },
+        {
+          "name": "glass of milk",
+          "emoji": "🥛",
+          "correct": true
+        }
+      ],
+      "hash": "560ad5ec9e21"
+    },
+    {
+      "type": "TOY",
+      "question": "PLAYTIME! CHOOSE ONE",
+      "narration": "Choose a toy for the kitten. Be careful!",
+      "reveal_line": "Yes! The ping pong ball. So fun!",
+      "hero_key": "TOY_2",
+      "options": [
+        {
+          "name": "brick",
+          "emoji": "🧱",
+          "correct": false
+        },
+        {
+          "name": "ping pong ball",
+          "emoji": "🏓",
+          "correct": true
+        },
+        {
+          "name": "cactus",
+          "emoji": "🌵",
+          "correct": false
+        },
+        {
+          "name": "traffic light",
+          "emoji": "🚦",
+          "correct": false
+        }
+      ],
+      "hash": "e5ca697c1356"
+    },
+    {
+      "type": "ODD",
+      "question": "ONE IS NOT LIKE THE OTHERS",
+      "narration": "Find the odd one out! Look carefully!",
+      "reveal_line": "That's right! The guitar is the odd one!",
+      "hero_key": "ODD_1",
+      "options": [
+        {
+          "name": "guitar",
+          "emoji": "🎸",
+          "correct": true
+        },
+        {
+          "name": "drum",
+          "emoji": "🥁",
+          "correct": false
+        },
+        {
+          "name": "drum",
+          "emoji": "🥁",
+          "correct": false
+        },
+        {
+          "name": "drum",
+          "emoji": "🥁",
+          "correct": false
+        }
+      ],
+      "hash": "f95afb42f2f8"
+    },
+    {
+      "type": "RAIN",
+      "question": "IT'S RAINING! CHOOSE ONE",
+      "narration": "Save the kitten from the rain! Choose fast!",
+      "reveal_line": "Yes! The tent. Safe and dry!",
+      "hero_key": "RAIN_1",
+      "options": [
+        {
+          "name": "sponge",
+          "emoji": "🧽",
+          "correct": false
+        },
+        {
+          "name": "ice cream",
+          "emoji": "🍦",
+          "correct": false
+        },
+        {
+          "name": "tent",
+          "emoji": "⛺",
+          "correct": true
+        },
+        {
+          "name": "book",
+          "emoji": "📕",
+          "correct": false
+        }
+      ],
+      "hash": "ea7a90cf34e0"
+    },
+    {
+      "type": "SLEEP",
+      "question": "BEDTIME! CHOOSE ONE",
+      "narration": "The kitten is sleepy. Where should it sleep?",
+      "reveal_line": "Yes! A cozy couch and lamp. Good night!",
+      "hero_key": "SLEEP_2",
+      "options": [
+        {
+          "name": "tornado",
+          "emoji": "🌪️",
+          "correct": false
+        },
+        {
+          "name": "loudspeaker",
+          "emoji": "📢",
+          "correct": false
+        },
+        {
+          "name": "volcano",
+          "emoji": "🌋",
+          "correct": false
+        },
+        {
+          "name": "couch and lamp",
+          "emoji": "🛋️",
+          "correct": true
+        }
+      ],
+      "hash": "a4d4ddfe8e8b"
+    }
+  ]
+}

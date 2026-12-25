@@ -1,0 +1,189 @@
+{
+  "id": "kg-20261231-sunnyday-855d",
+  "story": "sunny_day",
+  "story_label": "Sunny Day",
+  "publish_day": "2026-12-31",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "SUN",
+      "question": "KEEP THE KITTEN COOL",
+      "narration": "It's so hot outside! Help the kitten stay cool!",
+      "reveal_line": "Yes! The droplet. So cool!",
+      "hero_key": "SUN_1",
+      "options": [
+        {
+          "name": "blanket",
+          "emoji": "🛌",
+          "correct": false
+        },
+        {
+          "name": "ruler",
+          "emoji": "📏",
+          "correct": false
+        },
+        {
+          "name": "droplet",
+          "emoji": "💧",
+          "correct": true
+        },
+        {
+          "name": "shopping cart",
+          "emoji": "🛒",
+          "correct": false
+        }
+      ],
+      "hash": "5505cd63b7fe"
+    },
+    {
+      "type": "FOOD",
+      "question": "CHOOSE A FOOD FOR THE KITTEN",
+      "narration": "Feed the kitten! Choose correctly!",
+      "reveal_line": "That's right, the tuna can!",
+      "hero_key": "FOOD_3",
+      "options": [
+        {
+          "name": "socks",
+          "emoji": "🧦",
+          "correct": false
+        },
+        {
+          "name": "lemon",
+          "emoji": "🍋",
+          "correct": false
+        },
+        {
+          "name": "tuna can",
+          "emoji": "🥫",
+          "correct": true
+        },
+        {
+          "name": "umbrella",
+          "emoji": "☂️",
+          "correct": false
+        }
+      ],
+      "hash": "b48ed37f0791"
+    },
+    {
+      "type": "TOY",
+      "question": "PLAYTIME! CHOOSE ONE",
+      "narration": "Choose a toy for the kitten. Be careful!",
+      "reveal_line": "That's right, the teddy bear!",
+      "hero_key": "TOY_1",
+      "options": [
+        {
+          "name": "cactus",
+          "emoji": "🌵",
+          "correct": false
+        },
+        {
+          "name": "light bulb",
+          "emoji": "💡",
+          "correct": false
+        },
+        {
+          "name": "teddy bear",
+          "emoji": "🧸",
+          "correct": true
+        },
+        {
+          "name": "traffic light",
+          "emoji": "🚦",
+          "correct": false
+        }
+      ],
+      "hash": "d05d68525fff"
+    },
+    {
+      "type": "ODD",
+      "question": "ONE IS NOT LIKE THE OTHERS",
+      "narration": "Which one is different? Choose correctly!",
+      "reveal_line": "Yes! The shrimp is different!",
+      "hero_key": "ODD_1",
+      "options": [
+        {
+          "name": "fish",
+          "emoji": "🐟",
+          "correct": false
+        },
+        {
+          "name": "shrimp",
+          "emoji": "🦐",
+          "correct": true
+        },
+        {
+          "name": "fish",
+          "emoji": "🐟",
+          "correct": false
+        },
+        {
+          "name": "fish",
+          "emoji": "🐟",
+          "correct": false
+        }
+      ],
+      "hash": "c1e648737315"
+    },
+    {
+      "type": "BATH",
+      "question": "IT'S BATH TIME! PICK ONE",
+      "narration": "The kitten is so dirty! Where should it wash?",
+      "reveal_line": "That's right! Time to get clean!",
+      "hero_key": "BATH_1",
+      "options": [
+        {
+          "name": "sponge",
+          "emoji": "🧽",
+          "correct": true
+        },
+        {
+          "name": "volcano",
+          "emoji": "🌋",
+          "correct": false
+        },
+        {
+          "name": "ice",
+          "emoji": "🧊",
+          "correct": false
+        },
+        {
+          "name": "toilet",
+          "emoji": "🚽",
+          "correct": false
+        }
+      ],
+      "hash": "487c7a4ff5ac"
+    },
+    {
+      "type": "SLEEP",
+      "question": "PICK A COZY PLACE TO SLEEP",
+      "narration": "Bedtime! Choose a cozy place!",
+      "reveal_line": "Yes! A cozy bed. Good night!",
+      "hero_key": "SLEEP_2",
+      "options": [
+        {
+          "name": "kite",
+          "emoji": "🪁",
+          "correct": false
+        },
+        {
+          "name": "guitar",
+          "emoji": "🎸",
+          "correct": false
+        },
+        {
+          "name": "tornado",
+          "emoji": "🌪️",
+          "correct": false
+        },
+        {
+          "name": "bed",
+          "emoji": "🛏️",
+          "correct": true
+        }
+      ],
+      "hash": "0bf5493ffb74"
+    }
+  ]
+}

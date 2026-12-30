@@ -1,0 +1,189 @@
+{
+  "id": "kg-20270105-schoolday-ce4f",
+  "story": "school_day",
+  "story_label": "First Day of School",
+  "publish_day": "2027-01-05",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "FOOD",
+      "question": "GIVE THE KITTEN BREAKFAST",
+      "narration": "The kitten is so hungry! Choose the right food!",
+      "reveal_line": "Yes! The poultry leg. Yummy!",
+      "hero_key": "FOOD_3",
+      "options": [
+        {
+          "name": "battery",
+          "emoji": "🔋",
+          "correct": false
+        },
+        {
+          "name": "poultry leg",
+          "emoji": "🍗",
+          "correct": true
+        },
+        {
+          "name": "socks",
+          "emoji": "🧦",
+          "correct": false
+        },
+        {
+          "name": "umbrella",
+          "emoji": "☂️",
+          "correct": false
+        }
+      ],
+      "hash": "2c174b8e66fa"
+    },
+    {
+      "type": "SCHOOL",
+      "question": "SCHOOL TIME! CHOOSE ONE",
+      "narration": "School time! Choose correctly!",
+      "reveal_line": "That's right! Let's learn!",
+      "hero_key": "SCHOOL_1",
+      "options": [
+        {
+          "name": "guitar",
+          "emoji": "🎸",
+          "correct": false
+        },
+        {
+          "name": "books",
+          "emoji": "📚",
+          "correct": true
+        },
+        {
+          "name": "teapot",
+          "emoji": "🫖",
+          "correct": false
+        },
+        {
+          "name": "sock",
+          "emoji": "🧦",
+          "correct": false
+        }
+      ],
+      "hash": "13e96cc26b32"
+    },
+    {
+      "type": "DRINK",
+      "question": "WHAT CAN THE KITTEN DRINK?",
+      "narration": "The kitten is thirsty! Choose a drink!",
+      "reveal_line": "That's right! water bottle for the kitten!",
+      "hero_key": "DRINK_2",
+      "options": [
+        {
+          "name": "salt",
+          "emoji": "🧂",
+          "correct": false
+        },
+        {
+          "name": "water bottle",
+          "emoji": "💧",
+          "correct": true
+        },
+        {
+          "name": "candle",
+          "emoji": "🕯️",
+          "correct": false
+        },
+        {
+          "name": "clock",
+          "emoji": "⏰",
+          "correct": false
+        }
+      ],
+      "hash": "872d38d8e3dd"
+    },
+    {
+      "type": "ODD",
+      "question": "WHICH ONE IS DIFFERENT?",
+      "narration": "Find the odd one out! Look carefully!",
+      "reveal_line": "Yes! The basketball is different!",
+      "hero_key": "ODD_2",
+      "options": [
+        {
+          "name": "basketball",
+          "emoji": "🏀",
+          "correct": true
+        },
+        {
+          "name": "soccer ball",
+          "emoji": "⚽",
+          "correct": false
+        },
+        {
+          "name": "soccer ball",
+          "emoji": "⚽",
+          "correct": false
+        },
+        {
+          "name": "soccer ball",
+          "emoji": "⚽",
+          "correct": false
+        }
+      ],
+      "hash": "004ee2aaeaa8"
+    },
+    {
+      "type": "TOY",
+      "question": "CHOOSE A TOY FOR THE KITTEN",
+      "narration": "The kitten wants to play! Choose a safe toy!",
+      "reveal_line": "That's right, the ribbon!",
+      "hero_key": "TOY_1",
+      "options": [
+        {
+          "name": "ruler",
+          "emoji": "📏",
+          "correct": false
+        },
+        {
+          "name": "shopping cart",
+          "emoji": "🛒",
+          "correct": false
+        },
+        {
+          "name": "snake",
+          "emoji": "🐍",
+          "correct": false
+        },
+        {
+          "name": "ribbon",
+          "emoji": "🎀",
+          "correct": true
+        }
+      ],
+      "hash": "ea3db5f40069"
+    },
+    {
+      "type": "SLEEP",
+      "question": "WHERE SHOULD THE KITTEN SLEEP?",
+      "narration": "The kitten is sleepy. Where should it sleep?",
+      "reveal_line": "Yes! A cozy bed. Good night!",
+      "hero_key": "SLEEP_1",
+      "options": [
+        {
+          "name": "bed",
+          "emoji": "🛏️",
+          "correct": true
+        },
+        {
+          "name": "loudspeaker",
+          "emoji": "📢",
+          "correct": false
+        },
+        {
+          "name": "roller coaster",
+          "emoji": "🎢",
+          "correct": false
+        },
+        {
+          "name": "volcano",
+          "emoji": "🌋",
+          "correct": false
+        }
+      ],
+      "hash": "34e017089f11"
+    }
+  ]
+}

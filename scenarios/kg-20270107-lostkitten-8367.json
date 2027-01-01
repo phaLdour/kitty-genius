@@ -1,0 +1,189 @@
+{
+  "id": "kg-20270107-lostkitten-8367",
+  "story": "lost_kitten",
+  "story_label": "Lost Kitten",
+  "publish_day": "2027-01-07",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "FIND_MOM",
+      "question": "FIND THE KITTEN'S MOM",
+      "narration": "The kitten lost its mom! Which one is she?",
+      "reveal_line": "Yes! That's the mommy cat!",
+      "hero_key": "FIND_MOM_1",
+      "options": [
+        {
+          "name": "rabbit",
+          "emoji": "🐰",
+          "correct": false
+        },
+        {
+          "name": "duck",
+          "emoji": "🦆",
+          "correct": false
+        },
+        {
+          "name": "dog",
+          "emoji": "🐕",
+          "correct": false
+        },
+        {
+          "name": "cat",
+          "emoji": "🐈",
+          "correct": true
+        }
+      ],
+      "hash": "f59c381d50af"
+    },
+    {
+      "type": "DRINK",
+      "question": "WHAT CAN THE KITTEN DRINK?",
+      "narration": "Give the kitten something to drink. Choose correctly!",
+      "reveal_line": "Yes! The water bottle. So refreshing!",
+      "hero_key": "DRINK_1",
+      "options": [
+        {
+          "name": "paint palette",
+          "emoji": "🎨",
+          "correct": false
+        },
+        {
+          "name": "bell",
+          "emoji": "🔔",
+          "correct": false
+        },
+        {
+          "name": "water bottle",
+          "emoji": "💧",
+          "correct": true
+        },
+        {
+          "name": "lemon",
+          "emoji": "🍋",
+          "correct": false
+        }
+      ],
+      "hash": "bd018f940a39"
+    },
+    {
+      "type": "RAIN",
+      "question": "KEEP THE KITTEN DRY",
+      "narration": "It's raining! What keeps the kitten dry?",
+      "reveal_line": "That's right! No more rain!",
+      "hero_key": "RAIN_1",
+      "options": [
+        {
+          "name": "bucket",
+          "emoji": "🪣",
+          "correct": true
+        },
+        {
+          "name": "sponge",
+          "emoji": "🧽",
+          "correct": false
+        },
+        {
+          "name": "clock",
+          "emoji": "⏰",
+          "correct": false
+        },
+        {
+          "name": "kite",
+          "emoji": "🪁",
+          "correct": false
+        }
+      ],
+      "hash": "7c1a94a19235"
+    },
+    {
+      "type": "FOOD",
+      "question": "THE KITTEN IS HUNGRY! PICK ONE",
+      "narration": "The kitten is so hungry! Choose the right food!",
+      "reveal_line": "Yes! The yogurt. Yummy!",
+      "hero_key": "FOOD_1",
+      "options": [
+        {
+          "name": "cactus",
+          "emoji": "🌵",
+          "correct": false
+        },
+        {
+          "name": "sock",
+          "emoji": "🧦",
+          "correct": false
+        },
+        {
+          "name": "yogurt",
+          "emoji": "🥛",
+          "correct": true
+        },
+        {
+          "name": "balloon",
+          "emoji": "🎈",
+          "correct": false
+        }
+      ],
+      "hash": "e4ee9f8633bb"
+    },
+    {
+      "type": "TEETH",
+      "question": "BRUSH THE KITTEN'S TEETH! PICK ONE",
+      "narration": "What cleans the kitten's teeth?",
+      "reveal_line": "Yes! The toothbrush. Sparkly teeth!",
+      "hero_key": "TEETH_1",
+      "options": [
+        {
+          "name": "wrench",
+          "emoji": "🔧",
+          "correct": false
+        },
+        {
+          "name": "yo-yo",
+          "emoji": "🪀",
+          "correct": false
+        },
+        {
+          "name": "toothbrush",
+          "emoji": "🪥",
+          "correct": true
+        },
+        {
+          "name": "flashlight",
+          "emoji": "🔦",
+          "correct": false
+        }
+      ],
+      "hash": "2a1a8002ddad"
+    },
+    {
+      "type": "SLEEP",
+      "question": "THE KITTEN IS SLEEPY",
+      "narration": "The kitten is sleepy. Where should it sleep?",
+      "reveal_line": "Yes! A cozy couch and lamp. Good night!",
+      "hero_key": "SLEEP_2",
+      "options": [
+        {
+          "name": "trumpet",
+          "emoji": "🎺",
+          "correct": false
+        },
+        {
+          "name": "tornado",
+          "emoji": "🌪️",
+          "correct": false
+        },
+        {
+          "name": "couch and lamp",
+          "emoji": "🛋️",
+          "correct": true
+        },
+        {
+          "name": "roller coaster",
+          "emoji": "🎢",
+          "correct": false
+        }
+      ],
+      "hash": "037d6c176d6e"
+    }
+  ]
+}

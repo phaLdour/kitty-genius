@@ -1,0 +1,189 @@
+{
+  "id": "kg-20270108-beachday-f09a",
+  "story": "beach_day",
+  "story_label": "Beach Day",
+  "publish_day": "2027-01-08",
+  "title": "Choose Correctly. 🧠",
+  "rounds": [
+    {
+      "type": "SUN",
+      "question": "SUNNY DAY! CHOOSE ONE",
+      "narration": "Sunny day! What does the kitten need?",
+      "reveal_line": "That's right! Much better!",
+      "hero_key": "SUN_1",
+      "options": [
+        {
+          "name": "coat",
+          "emoji": "🧥",
+          "correct": false
+        },
+        {
+          "name": "gloves",
+          "emoji": "🧤",
+          "correct": false
+        },
+        {
+          "name": "shopping cart",
+          "emoji": "🛒",
+          "correct": false
+        },
+        {
+          "name": "ice cream",
+          "emoji": "🍦",
+          "correct": true
+        }
+      ],
+      "hash": "c1d2750eb2af"
+    },
+    {
+      "type": "DRINK",
+      "question": "WHAT CAN THE KITTEN DRINK?",
+      "narration": "The kitten is thirsty! Choose a drink!",
+      "reveal_line": "Yes! The water bottle. So refreshing!",
+      "hero_key": "DRINK_2",
+      "options": [
+        {
+          "name": "water bottle",
+          "emoji": "💧",
+          "correct": true
+        },
+        {
+          "name": "bell",
+          "emoji": "🔔",
+          "correct": false
+        },
+        {
+          "name": "hot pepper",
+          "emoji": "🌶️",
+          "correct": false
+        },
+        {
+          "name": "ice",
+          "emoji": "🧊",
+          "correct": false
+        }
+      ],
+      "hash": "0c5e4b844908"
+    },
+    {
+      "type": "TOY",
+      "question": "THE KITTEN WANTS TO PLAY",
+      "narration": "Choose a toy for the kitten. Be careful!",
+      "reveal_line": "That's right, the feather!",
+      "hero_key": "TOY_1",
+      "options": [
+        {
+          "name": "ruler",
+          "emoji": "📏",
+          "correct": false
+        },
+        {
+          "name": "backpack",
+          "emoji": "🎒",
+          "correct": false
+        },
+        {
+          "name": "feather",
+          "emoji": "🪶",
+          "correct": true
+        },
+        {
+          "name": "light bulb",
+          "emoji": "💡",
+          "correct": false
+        }
+      ],
+      "hash": "092431e7b132"
+    },
+    {
+      "type": "ODD",
+      "question": "FIND THE ODD ONE OUT",
+      "narration": "Find the odd one out! Look carefully!",
+      "reveal_line": "Yes! The strawberry is different!",
+      "hero_key": "ODD_1",
+      "options": [
+        {
+          "name": "cherries",
+          "emoji": "🍒",
+          "correct": false
+        },
+        {
+          "name": "cherries",
+          "emoji": "🍒",
+          "correct": false
+        },
+        {
+          "name": "cherries",
+          "emoji": "🍒",
+          "correct": false
+        },
+        {
+          "name": "strawberry",
+          "emoji": "🍓",
+          "correct": true
+        }
+      ],
+      "hash": "92ec27e2c402"
+    },
+    {
+      "type": "FOOD",
+      "question": "GIVE THE KITTEN BREAKFAST",
+      "narration": "Feed the kitten! Choose correctly!",
+      "reveal_line": "That's right, the yogurt!",
+      "hero_key": "FOOD_3",
+      "options": [
+        {
+          "name": "battery",
+          "emoji": "🔋",
+          "correct": false
+        },
+        {
+          "name": "yogurt",
+          "emoji": "🥛",
+          "correct": true
+        },
+        {
+          "name": "wastebasket",
+          "emoji": "🗑️",
+          "correct": false
+        },
+        {
+          "name": "lemon",
+          "emoji": "🍋",
+          "correct": false
+        }
+      ],
+      "hash": "2351945b1962"
+    },
+    {
+      "type": "SLEEP",
+      "question": "THE KITTEN IS SLEEPY",
+      "narration": "Bedtime! Choose a cozy place!",
+      "reveal_line": "That's right. Sweet dreams, kitty!",
+      "hero_key": "SLEEP_1",
+      "options": [
+        {
+          "name": "tornado",
+          "emoji": "🌪️",
+          "correct": false
+        },
+        {
+          "name": "drum",
+          "emoji": "🥁",
+          "correct": false
+        },
+        {
+          "name": "bed",
+          "emoji": "🛏️",
+          "correct": true
+        },
+        {
+          "name": "guitar",
+          "emoji": "🎸",
+          "correct": false
+        }
+      ],
+      "hash": "0b6360d702cb"
+    }
+  ]
+}
